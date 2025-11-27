@@ -1,0 +1,8 @@
+flask
+tensorflow
+firebase-admin
+google-cloud-storage
+scikit-learn
+pillow
+matplotlib
+seaborn
